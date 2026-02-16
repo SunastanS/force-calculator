@@ -38,16 +38,21 @@ class _CalculatorPageState extends State<CalculatorPage> {
                       horizontal: 24,
                       vertical: 12,
                     ),
-                    alignment: Alignment.bottomRight,
-                    child: Text(
-                      _engine.display,
-                      key: const Key('display'),
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: const TextStyle(
-                        color: Colors.white,
-                        fontSize: 56,
-                        fontWeight: FontWeight.w400,
+                    child: Align(
+                      alignment: Alignment.bottomRight,
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        alignment: Alignment.centerRight,
+                        child: Text(
+                          _engine.display,
+                          key: const Key('display'),
+                          maxLines: 1,
+                          style: const TextStyle(
+                            color: Colors.white,
+                            fontSize: 56,
+                            fontWeight: FontWeight.w400,
+                          ),
+                        ),
                       ),
                     ),
                   ),
